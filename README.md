@@ -88,9 +88,3 @@ Outputs land in `dist/linux/` and `dist/windows/`. See [`docs/PACKAGING.md`](doc
 Push a `v*` tag to build installers in CI and attach them to the GitHub Release.
 
 Manual acceptance checklist: [`docs/ACCEPTANCE.md`](docs/ACCEPTANCE.md).
-
-## Versions
-
-- v0.1: local forwards, keepalive/reconnect, patchbay, tray, packaging
-- v0.2: remote/SOCKS, scenes/groups, templates, ssh import, Ctrl+K, health checks
-- v1.0: jump chains, agent, export/backup, update check, `cmd/pmt`

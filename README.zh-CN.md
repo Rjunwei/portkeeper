@@ -88,9 +88,3 @@ bash scripts/package.sh
 推送 `v*` 标签后，CI 会构建安装包并挂到 GitHub Release。
 
 手工验收清单：[`docs/ACCEPTANCE.md`](docs/ACCEPTANCE.md)。
-
-## 版本
-
-- v0.1：Local 转发、保活重连、配线板、托盘、打包脚本
-- v0.2：Remote/SOCKS、Scene/Group、模板、导入 ssh、Ctrl+K、健康检查
-- v1.0：Jump 链、agent、导出/备份、检查更新、`cmd/pmt`
