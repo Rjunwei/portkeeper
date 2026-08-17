@@ -1,5 +1,9 @@
 **English** | [中文](README.zh-CN.md)
 
+<p align="center">
+  <img src="build/appicon.png" width="128" height="128" alt="PortKeeper">
+</p>
+
 # PortKeeper
 
 SSH port-mapping desktop app with a patchbay UI. Windows and Ubuntu. Built with Wails v2, Go, and Vue 3.

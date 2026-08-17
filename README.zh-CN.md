@@ -1,5 +1,9 @@
 [English](README.md) | **中文**
 
+<p align="center">
+  <img src="build/appicon.png" width="128" height="128" alt="PortKeeper">
+</p>
+
 # PortKeeper
 
 SSH 端口映射桌面工具（配线板 UI）。Windows + Ubuntu。Wails v2 + Go + Vue 3。
