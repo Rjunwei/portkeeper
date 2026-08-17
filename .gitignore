@@ -1,0 +1,12 @@
+build/bin
+node_modules
+frontend/dist
+frontend/wailsjs/go/models.ts
+*.exe
+*.deb
+dist/
+dist-pmt
+.idea/
+.vscode/
+*.log
+config.json.tmp

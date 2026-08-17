@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=PortKeeper
+Comment=SSH port mapping patchbay
+Exec=env WEBKIT_DISABLE_COMPOSITING_MODE=1 portkeeper
+Icon=portkeeper
+Terminal=false
+Type=Application
+Categories=Network;Utility;
+StartupWMClass=portkeeper
+X-GNOME-Autostart-enabled=false

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <!-- PortKeeper: two jacks + a patch cable on a dark plate -->
+  <rect width="1024" height="1024" rx="224" fill="#121612"/>
+  <rect x="28" y="28" width="968" height="968" rx="196" fill="none" stroke="#2a302a" stroke-width="24"/>
+  <path d="M292 512 C 420 288, 604 736, 732 512" fill="none" stroke="#5ee2a0" stroke-width="56" stroke-linecap="round"/>
+  <circle cx="292" cy="512" r="92" fill="#121612" stroke="#5ee2a0" stroke-width="44"/>
+  <circle cx="292" cy="512" r="28" fill="#5ee2a0"/>
+  <circle cx="732" cy="512" r="92" fill="#5ee2a0"/>
+  <circle cx="732" cy="512" r="28" fill="#06140d"/>
+</svg>
